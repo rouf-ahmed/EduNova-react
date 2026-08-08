@@ -1,0 +1,13 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+
+const BackToTop = () => {
+    return (
+        <>
+            {/*  Back to Top  */}
+    <a href="#" className="btn btn-lg btn-primary btn-lg-square edunova-back-to-top"><i className="bi bi-arrow-up"></i></a>
+        </>
+    );
+};
+
+export default BackToTop;

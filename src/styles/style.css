@@ -1,0 +1,1565 @@
+/********** Template CSS **********/
+:root {
+    --primary: #2563EB;
+    --light: #F0FBFC;
+    --dark: #181d38;
+    --color-text-primary: #111827;
+    --color-text-secondary: #6B7280;
+    --color-border: #E5E7EB;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+}
+
+.btn {
+    background-color:#2563EB;
+    
+}
+
+.btn a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.btn-light {
+    background-color: var(--light);
+}
+
+.fw-medium {
+    font-weight: 600 !important;
+}
+
+.fw-semi-bold {
+    font-weight: 700 !important;
+}
+
+.edunova-back-to-top {
+    position: fixed;
+    display: none;
+    left: 45px;
+    bottom: 45px;
+    z-index: 99;
+}
+
+
+/*** Spinner ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/*** Button ***/
+.btn {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 600;
+    transition: .5s;
+}
+
+.btn.btn-primary,
+.btn.btn-secondary {
+    color: #FFFFFF;
+}
+
+.btn-square {
+    width: 38px;
+    height: 38px;
+}
+
+.btn-sm-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-lg-square {
+    width: 48px;
+    height: 48px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 0px;
+}
+
+
+/*** Navbar ***/
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    margin-right: 30px;
+    padding: 25px 0;
+    color: #FFFFFF;
+    font-size: 15px;
+    text-transform: uppercase;
+    outline: none;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--primary);
+}
+
+/* ---------- SECTION ---------- */
+.edunova-notes-badge{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:50px;
+    background:#EEF4FF;
+    color:#2563EB;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.8px;
+    margin-bottom:18px;
+}
+.edunova-notes-title{
+    font-size:42px;
+    font-weight:800;
+    color:#0F172A;
+    margin-bottom:14px;
+}
+.edunova-notes-subtitle{
+    max-width:620px;
+    margin:auto;
+    color:#64748B;
+    font-size:16px;
+    line-height:1.8;
+}
+
+/* ---------- CARD ---------- */
+.edunova-note-card{
+    background:#fff;
+    border:1px solid #EEF2F7;
+    border-radius:22px;
+    padding:30px;
+    height:100%;
+    transition:.35s ease;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(15,23,42,.05);
+}
+.edunova-note-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 60px rgba(37,99,235,.15);
+    border-color:#D6E4FF;
+}
+
+/* video */
+.edunova-note-video{
+    position:relative;
+    width:calc(100% + 60px);
+    margin-left:-30px;
+    margin-right:0;
+    margin-top:-30px;
+    padding-bottom:56.25%;
+    border-radius:22px 22px 0 0;
+    overflow:hidden;
+    background:#0F172A;
+    margin-bottom:18px;
+}
+.edunova-note-video-media{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:0;
+    display:block;
+}
+
+/* top */
+.edunova-note-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:28px;
+}
+
+/* icon */
+.edunova-icon-box{
+    width:72px;
+    height:72px;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    font-size:28px;
+    transition:.35s;
+}
+.edunova-note-card:hover .edunova-icon-box{
+    transform:scale(1.08) rotate(-5deg);
+}
+
+/* gradients */
+.edunova-icon-blue{
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+}
+.edunova-icon-cyan{
+    background:linear-gradient(135deg,#06B6D4,#3B82F6);
+}
+.edunova-icon-purple{
+    background:linear-gradient(135deg,#7C3AED,#A855F7);
+}
+.edunova-icon-orange{
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+}
+
+/* badge */
+.edunova-premium-badge{
+    background:#DBEAFE;
+    color:#1E40AF;
+    padding:8px 16px;
+    border-radius:50px;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.6px;
+    border:1px solid #93C5FD;
+}
+.edunova-free-badge{
+    background:#DCFCE7;
+    color:#15803D;
+    border:1px solid #86EFAC;
+}
+
+
+/* ---------- NOTE CARD TEXT (missing from original CSS, added here) ---------- */
+.edunova-note-title{
+    font-size:19px;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:10px;
+}
+.edunova-note-desc{
+    font-size:14.5px;
+    color:#64748B;
+    line-height:1.7;
+    margin-bottom:22px;
+}
+
+
+/* ---------- NOTE BUTTON (missing from original CSS, added here) ---------- */
+.edunova-note-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:14px;
+    font-weight:700;
+    color:#2563EB;
+    text-decoration:none;
+    transition:.3s;
+}
+.edunova-note-btn i{
+    font-size:12px;
+    transition:.3s;
+}
+.edunova-note-btn:hover{
+    color:#1D4ED8;
+    gap:12px;
+}
+.edunova-note-btn:hover i{
+    transform:translateX(3px);
+}
+
+
+@media (max-width: 991.98px) {
+    .navbar-light .navbar-nav .nav-link {
+        margin-right: 0;
+        padding: 10px 0;
+    }
+
+    .navbar-light .navbar-nav {
+        border-top: 1px solid #EEEEEE;
+    }
+}
+
+.navbar-light .navbar-brand,
+.navbar-light a.btn {
+    height: 75px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.navbar-light.sticky-top {
+    top: -100px;
+    transition: .5s;
+}
+
+.navbar-toggler-icon {
+    color: #2563EB;
+}
+
+.navbar-toggler {
+    border: 2px solid #2563EB;
+}
+
+@media (min-width: 992px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        margin-top: 0;
+        opacity: 0;
+        visibility: hidden;
+        transition: .5s;
+    }
+
+    .navbar .dropdown-menu.fade-down {
+        top: 100%;
+        transform: rotateX(-75deg);
+        transform-origin: 0% 0%;
+    }
+
+    .navbar .nav-item:hover .dropdown-menu {
+        top: 100%;
+        transform: rotateX(0deg);
+        visibility: visible;
+        transition: .5s;
+        opacity: 1;
+    }
+}
+
+/*** Header carousel — CTA button hover (left-to-right white fill via ::before) ***/
+
+.edunova-header-carousel .btn-primary,
+.edunova-header-carousel .btn-light {
+    position: relative;
+    overflow: hidden;
+    /* text sits in the normal stacking level; ::before at z-index:1 will cover it */
+    /* color transition is delayed slightly so black text appears as the fill arrives */
+    transition: color 0.15s ease-in-out 0.35s;
+}
+
+/* ::before = white fill layer, expands left → right */
+.edunova-header-carousel .btn-primary::before,
+.edunova-header-carousel .btn-light::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: #ffffff;
+    z-index: -1;
+    transition: width 0.5s ease-in-out;
+}
+
+/* On hover: white fill expands, text snaps to black just as fill completes */
+.edunova-header-carousel .btn-primary:hover,
+.edunova-header-carousel .btn-light:hover {
+    color: #000000;
+}
+
+.edunova-header-carousel .btn-primary:hover::before,
+.edunova-header-carousel .btn-light:hover::before {
+    width: 100%;
+}
+
+.edunova-header-carousel .owl-carousel-item {
+    position: relative;
+    height: 100vh;
+}
+
+.edunova-header-carousel p {
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+@media (max-width: 1300px) {
+    .edunova-header-carousel .owl-carousel-item {
+        position: relative;
+        min-height: 80vh;
+    }
+
+    .edunova-header-carousel .owl-carousel-item img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 768px) {
+    .edunova-header-carousel .owl-carousel-item {
+        position: relative;
+        min-height: 500px;
+    }
+
+    .edunova-header-carousel .owl-carousel-item img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 430px) {
+
+    .edunova-header-carousel .owl-carousel-item {
+        position: relative;
+        height: 500px;
+    }
+
+    .edunova-header-carousel .owl-carousel-item img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .edunova-header-carousel h1 {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .edunova-header-carousel p {
+        margin-top: 20px;
+        font-size: 15px;
+        line-height: 20px;
+    }
+}
+
+.edunova-header-carousel .owl-nav {
+    position: absolute;
+    top: 50%;
+    right: 8%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+}
+
+.edunova-header-carousel .owl-nav .owl-prev,
+.edunova-header-carousel .owl-nav .owl-next {
+    margin: 7px 0;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid #FFFFFF;
+    font-size: 22px;
+    transition: .5s;
+}
+
+.edunova-header-carousel .owl-nav .owl-prev:hover,
+.edunova-header-carousel .owl-nav .owl-next:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.edunova-page-header {
+    background: linear-gradient(rgba(24, 29, 56, .7), rgba(24, 29, 56, .7)), url(/img/HeroBannerAll.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.edunova-page-header-inner {
+    background: rgba(15, 23, 43, .7);
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    color: var(--light);
+}
+
+
+/*** Section Title ***/
+.edunova-section-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+.edunova-section-title::before {
+    position: absolute;
+    content: "";
+    width: calc(100% + 80px);
+    height: 2px;
+    top: 4px;
+    left: -40px;
+    background: var(--primary);
+    z-index: -1;
+}
+
+.edunova-section-title::after {
+    position: absolute;
+    content: "";
+    width: calc(100% + 120px);
+    height: 2px;
+    bottom: 5px;
+    left: -60px;
+    background: var(--primary);
+    z-index: -1;
+}
+
+.edunova-section-title.text-start::before {
+    width: calc(100% + 40px);
+    left: 0;
+}
+
+.edunova-section-title.text-start::after {
+    width: calc(100% + 60px);
+    left: 0;
+}
+
+
+/*** Service ***/
+.edunova-service-item {
+    transition: .5s;
+}
+
+
+.edunova-service-item i {
+    color: var(--primary);
+}
+
+.edunova-service-item:hover {
+    margin-top: -10px;
+    background: var(--primary);
+}
+
+.edunova-service-item * {
+    transition: all .3s ease-in-out;
+}
+
+.edunova-service-item:hover * {
+    color: #fff !important;
+}
+
+.edunova-course-item img {
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+}
+
+/*** Categories & Courses ***/
+
+.edunova-category .content {
+    cursor: pointer;
+    transition: .5s;
+}
+
+.edunova-category .content:hover {
+    background-color: var(--primary);
+    color: #fff;
+}
+
+.edunova-category .content h5 a {
+    text-decoration: none;
+    color: var(--dark);
+    transition: all 0.3s ease-in-out;
+}
+
+.edunova-category .content:hover h5 a {
+    color: #fff !important;
+}
+
+.edunova-category img {
+    width: 50px;
+    height: 50px;
+}
+
+.edunova-category img,
+.edunova-course-item img {
+    transition: .5s;
+}
+
+.edunova-category a:hover img,
+.edunova-course-item:hover img {
+    transform: scale(1.1);
+    margin-top: -10px;
+}
+
+
+/*** Team ***/
+.edunova-team-item img {
+    transition: .5s;
+}
+
+.edunova-team-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Team member social icons */
+.edunova-team-item .btn-sm-square {
+    transition: all 0.3s ease;
+}
+
+.edunova-team-item .btn-sm-square:hover {
+    background: #2563EB !important;
+    border-color: #2563EB !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+
+/*** Testimonial ***/
+.edunova-testimonial-carousel::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+    z-index: 1;
+}
+
+.edunova-testimonial-carousel::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+    z-index: 1;
+}
+
+@media (min-width: 768px) {
+
+    .edunova-testimonial-carousel::before,
+    .edunova-testimonial-carousel::after {
+        width: 200px;
+    }
+}
+
+@media (min-width: 992px) {
+
+    .edunova-testimonial-carousel::before,
+    .edunova-testimonial-carousel::after {
+        width: 300px;
+    }
+}
+
+.edunova-testimonial-carousel .owl-item .edunova-testimonial-text,
+.edunova-testimonial-carousel .owl-item.center .edunova-testimonial-text * {
+    transition: .5s;
+}
+
+.edunova-testimonial-carousel .owl-item.center .edunova-testimonial-text {
+    background: var(--primary) !important;
+}
+
+.edunova-testimonial-carousel .owl-item.center .edunova-testimonial-text * {
+    color: #FFFFFF !important;
+}
+
+.edunova-testimonial-carousel .owl-dots {
+    margin-top: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.edunova-testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #CCCCCC;
+    transition: .5s;
+}
+
+.edunova-testimonial-carousel .owl-dot.active {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+
+/*** Footer ***/
+.edunova-footer .btn.edunova-btn-social {
+    margin-right: 5px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light);
+    font-weight: normal;
+    border: 1px solid #FFFFFF;
+    border-radius: 35px;
+    transition: .3s;
+}
+
+.edunova-footer .btn.edunova-btn-social:hover {
+    color: var(--primary);
+}
+
+.edunova-footer .btn.btn-link {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    text-align: left;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: normal;
+    text-transform: capitalize;
+    transition: .3s;
+}
+
+.edunova-footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.edunova-footer .btn.btn-link:hover {
+    letter-spacing: 1px;
+    box-shadow: none;
+}
+
+.edunova-footer .edunova-copyright {
+    padding: 25px 0;
+    font-size: 15px;
+    border-top: 1px solid rgba(256, 256, 256, .1);
+}
+
+.edunova-footer .edunova-copyright a {
+    color: var(--light);
+}
+
+.edunova-footer .edunova-footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 255, 255, .1);
+}
+
+.edunova-footer .edunova-footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
+.edunova-feature-card {
+    transition: .5s;
+}
+.edunova-feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+    border-color: rgba(37, 99, 235, 0.4);
+}
+
+/* ── Contact Form Card ──────────────────────────────────────────── */
+.edunova-contact-form-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    padding: 40px 36px;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.edunova-input-group-icon {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.edunova-input-group-icon i {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2563EB;
+    font-size: 14px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.edunova-input-group-icon-left i {
+    left: 18px;
+}
+
+/* Textarea icon aligned to top-left instead of center */
+.edunova-input-group-icon:has(textarea) i {
+    top: 18px;
+    transform: none;
+}
+
+.edunova-input-group-icon .form-control {
+    width: 100%;
+    padding: 14px 18px 14px 48px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 50px;
+    background: #f9fafb;
+    font-size: 14px;
+    color: #111827;
+    transition: all 0.25s ease;
+    box-shadow: none;
+    outline: none;
+}
+
+.edunova-input-group-icon .form-control:focus {
+    border-color: #2563EB;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.edunova-input-group-icon textarea.form-control {
+    border-radius: 20px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    resize: vertical;
+    min-height: 150px;
+}
+
+.edunova-contact-form-card .btn-primary {
+    background: linear-gradient(90deg, #2563EB 0%, #3b82f6 100%);
+    border: none;
+    border-radius: 50px;
+    padding: 14px 24px;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.25);
+    transition: all 0.3s ease;
+}
+
+.edunova-contact-form-card .btn-primary:hover {
+    background: linear-gradient(90deg, #1D4ED8 0%, #2563EB 100%);
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.35);
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+.edunova-contact-form-card .btn-primary:active {
+    transform: translateY(0);
+}
+
+/* ── Contact Info List ──────────────────────────────────────────── */
+.edunova-contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.edunova-contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.edunova-contact-info-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #2563EB;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.edunova-contact-info-body {
+    flex: 1;
+}
+
+.edunova-contact-info-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 4px 0;
+}
+
+.edunova-contact-info-text {
+    font-size: 15px;
+    font-weight: 500;
+    color: #2563EB;
+    margin: 0 0 2px 0;
+}
+
+.edunova-contact-info-sub {
+    font-size: 14px;
+    color: #6B7280;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ── Newsletter Compact ─────────────────────────────────────────── */
+.edunova-newsletter-compact {
+    margin-top: 24px;
+    padding: 26px 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+.edunova-newsletter-compact-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 4px 0;
+}
+
+.edunova-newsletter-compact-desc {
+    font-size: 13px;
+    color: #6B7280;
+    margin: 0 0 16px 0;
+    line-height: 1.5;
+}
+
+.edunova-newsletter-compact-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.edunova-newsletter-compact-input {
+    flex: 1 1 auto;
+    padding: 11px 16px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 50px;
+    background: #f9fafb;
+    font-size: 14px;
+    color: #111827;
+    outline: none;
+    transition: all 0.25s ease;
+    min-width: 0;
+}
+
+.edunova-newsletter-compact-input:focus {
+    border-color: #2563EB;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.edunova-newsletter-compact-btn {
+    flex: 0 0 auto;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #2563EB 0%, #3b82f6 100%);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+    white-space: nowrap;
+}
+
+.edunova-newsletter-compact-btn:hover {
+    background: linear-gradient(90deg, #1D4ED8 0%, #2563EB 100%);
+    box-shadow: 0 10px 28px rgba(37, 99, 235, 0.35);
+    transform: translateY(-1px);
+    color: #ffffff;
+}
+
+.edunova-newsletter-compact-btn:active {
+    transform: translateY(0);
+}
+
+/* Equalize contact section columns */
+@media (min-width: 992px) {
+    .edunova-contact-section-row {
+        align-items: stretch;
+    }
+
+    .edunova-contact-section-row .col-lg-6 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .edunova-contact-section-row .edunova-contact-form-card {
+        flex: 1;
+        max-width: 110%;
+        margin-left: 5%;
+    }
+
+    .edunova-contact-section-row .edunova-newsletter-compact {
+        margin-top: auto;
+    }
+}
+
+@media (max-width: 575px) {
+    .edunova-newsletter-compact {
+        padding: 22px 18px;
+    }
+
+    .edunova-newsletter-compact-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .edunova-newsletter-compact-input,
+    .edunova-newsletter-compact-btn {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+}
+
+
+/*  */
+/* ================================================================
+   EduNova — Footer Component
+   Premium SaaS Light Theme (standalone HTML/CSS version)
+   ================================================================ */
+
+ 
+.edunova-footer {
+  background: #FFFFFF;
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-16) var(--space-6) var(--space-8);
+  position: relative;
+  overflow: hidden;
+}
+
+.edunova-footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.edunova-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: var(--space-12);
+  margin-bottom: var(--space-10);
+}
+
+/* ── Brand ────────────────────────────────────────────────────── */
+.edunova-footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: var(--space-4);
+  cursor: pointer;
+  transition: transform 220ms ease;
+}
+
+.edunova-footer-logo:hover {
+  transform: translateY(-2px);
+}
+
+.edunova-footer-logo-img {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+}
+
+.edunova-footer-logo-text {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1;
+}
+
+.edunova-footer-brand-edu {
+  color: #111827;
+  transition: color 250ms ease;
+}
+
+.edunova-footer-brand-nova {
+  color: #2563EB;
+  transition: color 250ms ease;
+}
+
+.edunova-footer-logo:hover .edunova-footer-brand-edu,
+.edunova-footer-logo:hover .edunova-footer-brand-nova {
+  color: #1D4ED8;
+}
+
+.edunova-footer-description {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  max-width: 320px;
+  margin: 0;
+}
+
+/* ── Links ────────────────────────────────────────────────────── */
+.edunova-footer-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-4) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.edunova-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.edunova-footer-link {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 220ms ease, transform 220ms ease;
+  position: relative;
+}
+
+.edunova-footer-link:hover {
+  color: #2563EB;
+  transform: translateY(-1px);
+}
+
+.edunova-footer-link-text {
+  position: relative;
+}
+
+.edunova-footer-link-underline {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: #2563EB;
+  transition: width 250ms ease;
+  border-radius: 2px;
+}
+
+.edunova-footer-link:hover .edunova-footer-link-underline {
+  width: 100%;
+}
+
+/* ── Contact ──────────────────────────────────────────────────── */
+.edunova-footer-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-4) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.edunova-footer-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 220ms ease, transform 220ms ease;
+}
+
+.edunova-footer-contact-item:hover {
+  color: #2563EB;
+  transform: translateY(-1px);
+}
+
+.edunova-footer-contact-icon {
+  color: #2563EB;
+  flex-shrink: 0;
+  opacity: 0.8;
+  transition: opacity 220ms ease;
+}
+
+.edunova-footer-contact-item:hover .edunova-footer-contact-icon {
+  opacity: 1;
+}
+
+/* ── Social Icons ─────────────────────────────────────────────── */
+.edunova-social-links .fab {
+  height: 40px;
+  width: 40px;
+  font-size: 20px;
+  line-height: 40px;
+  border: 1px solid #6900967d;
+  margin: 5px 5px;
+  cursor: pointer;
+  transition: .5s;
+  display: inline-block;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.edunova-social-links .fab:hover {
+  background: #009688;
+  color: #fff;
+  transform: translateY(-9px);
+}
+
+.edunova-social-links :nth-child(2) {
+  color: #030913;
+}
+
+.edunova-social-links :nth-child(3) {
+  color: #0A66C2;
+}
+
+.edunova-social-links :nth-child(4) {
+  color: rgb(29 161 242);
+}
+
+.edunova-social-links :nth-child(5) {
+  color: rgb(253 10 89);
+}
+
+/* ── Bottom Footer ────────────────────────────────────────────── */
+.edunova-footer-bottom {
+  margin-top: var(--space-6);
+}
+
+.edunova-footer-divider {
+  height: 1px;
+  background: var(--color-border);
+  margin-bottom: var(--space-6);
+}
+
+.edunova-footer-bottom-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.edunova-footer-copyright {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.edunova-footer-bottom-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.edunova-footer-bottom-link {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 220ms ease;
+}
+
+.edunova-footer-bottom-link:hover {
+  color: #2563EB;
+}
+
+.edunova-footer-bottom-separator {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  user-select: none;
+}
+
+/* ── Responsive: Tablet (768px - 1024px) ──────────────────────── */
+@media (max-width: 1024px) {
+  .edunova-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+
+  .edunova-footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .edunova-footer-description {
+    max-width: 100%;
+  }
+}
+
+/* ── Responsive: Mobile (<768px) ──────────────────────────────── */
+@media (max-width: 767px) {
+  .edunova-footer {
+    padding: var(--space-8) var(--space-5) var(--space-5);
+    overflow: hidden;
+  }
+
+  .edunova-footer-container {
+    padding: 0 var(--space-5);
+    max-width: 100%;
+  }
+
+  .edunova-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6) var(--space-4);
+    width: 100%;
+  }
+
+  .edunova-footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .edunova-social-links {
+    grid-column: 1 / -1;
+  }
+
+  .edunova-footer-logo {
+    justify-content: center;
+  }
+
+  .edunova-footer-logo-img {
+    height: 36px;
+  }
+
+  .edunova-footer-logo-text {
+    font-size: 20px;
+  }
+
+  .edunova-footer-description {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .edunova-footer-links {
+    align-items: flex-start;
+  }
+
+  .edunova-footer-contact-list {
+    align-items: flex-start;
+  }
+
+  .edunova-footer-contact-item {
+    justify-content: flex-start;
+  }
+
+  .edunova-social-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .edunova-social-links .fab {
+    margin: 0;
+  }
+
+  .edunova-footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-2);
+  }
+
+  .edunova-footer-bottom-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .edunova-footer-logo-img {
+    height: 32px;
+  }
+
+  .edunova-footer-logo-text {
+    font-size: 18px;
+  }
+
+  .edunova-social-links .fab {
+    height: 36px;
+    width: 36px;
+    font-size: 18px;
+    line-height: 36px;
+  }
+
+  .edunova-footer {
+    padding: var(--space-6) var(--space-4) var(--space-4);
+    overflow: hidden;
+  }
+
+  .edunova-footer-container {
+    padding: 0 var(--space-4);
+    max-width: 100%;
+  }
+
+  .edunova-footer-grid {
+    gap: var(--space-5) var(--space-3);
+  }
+
+  .edunova-footer-heading {
+    font-size: 13px;
+  }
+
+  .edunova-footer-link {
+    font-size: 13px;
+  }
+
+  .edunova-footer-contact-item {
+    font-size: 13px;
+  }
+
+  .edunova-footer-description {
+    font-size: 13px;
+  }
+
+  .edunova-footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-2);
+  }
+
+  .edunova-footer-bottom-links {
+    justify-content: center;
+    gap: var(--space-2);
+  }
+
+  .edunova-footer-copyright {
+    font-size: 12px;
+  }
+
+  .edunova-footer-bottom-link {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 375px) {
+  .edunova-footer {
+    padding: var(--space-6) var(--space-4) var(--space-4);
+    overflow: hidden;
+  }
+
+  .edunova-footer-container {
+    padding: 0 var(--space-4);
+    max-width: 100%;
+  }
+
+  .edunova-footer-logo-img {
+    height: 28px;
+  }
+
+  .edunova-footer-logo-text {
+    font-size: 16px;
+  }
+
+  .edunova-social-links .fab {
+    height: 32px;
+    width: 32px;
+    font-size: 16px;
+    line-height: 32px;
+  }
+
+  .edunova-footer-grid {
+    gap: var(--space-4) var(--space-2);
+  }
+
+  .edunova-footer-heading {
+    font-size: 12px;
+  }
+
+  .edunova-footer-link {
+    font-size: 12px;
+  }
+
+  .edunova-footer-contact-item {
+    font-size: 12px;
+  }
+
+  .edunova-footer-description {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 320px) {
+  .edunova-footer {
+    padding: var(--space-5) var(--space-4) var(--space-3);
+    overflow: hidden;
+  }
+
+  .edunova-footer-container {
+    padding: 0 var(--space-4);
+    max-width: 100%;
+  }
+
+  .edunova-footer-logo-img {
+    height: 26px;
+  }
+
+  .edunova-footer-logo-text {
+    font-size: 15px;
+  }
+
+  .edunova-social-links .fab {
+    height: 30px;
+    width: 30px;
+    font-size: 15px;
+    line-height: 30px;
+  }
+
+  .edunova-footer-grid {
+    gap: var(--space-4) var(--space-2);
+  }
+
+  .edunova-footer-heading {
+    font-size: 11px;
+  }
+
+  .edunova-footer-link {
+    font-size: 11px;
+  }
+
+  .edunova-footer-contact-item {
+    font-size: 11px;
+  }
+
+  .edunova-footer-description {
+    font-size: 11px;
+  }
+}
+
+/* ===== FIX: Hero carousel "Explore Premium" (btn-light) hover text disappearing ===== */
+.edunova-header-carousel .btn-light:hover {
+    color: #000000 !important;
+    border-color: #ffffff;
+}
+
+/* ===== SIMPLE HOVER: Read More / Get Started buttons (no fill effect) ===== */
+a.btn.text-light:hover {
+    background-color: #1dc2d8;
+    color: #ba1414;
+    border: none;
+}
+
+/* ===== SIMPLE HOVER: Back to top scroll button (no fill effect) ===== */
+a.btn.edunova-back-to-top:hover {
+    background-color: #1D4ED8;
+    color: #ffffff;
+    border: none;
+}
