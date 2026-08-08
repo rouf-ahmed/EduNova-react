@@ -14,7 +14,7 @@ const Navbar = () => {
             <span className="navbar-toggler-icon"></span>
         </button>
         <div className="collapse navbar-collapse" id="navbarCollapse">
-            <div className="navbar-nav ms-auto p-4 p-lg-0">
+            <div className="navbar-nav ms-auto me-lg-4 p-4 p-lg-0">
                 <Link to="/" className="nav-item nav-link active">Home</Link>
                 <Link to="/about" className="nav-item nav-link">About</Link>
                 <Link to="/courses" className="nav-item nav-link">Courses</Link>
@@ -23,18 +23,13 @@ const Navbar = () => {
                     <div className="dropdown-menu fade-down m-0">
                         <Link to="/team" className="dropdown-item">Our Team</Link>
                         <Link to="/testimonial" className="dropdown-item">Testimonial</Link>
-
                     </div>
                 </div>
                 <Link to="/contact" className="nav-item nav-link">Contact</Link>
 
-                <a href="#" className="nav-item nav-link">
-
-                <div id="google_translate_element">
+                <div className="nav-item nav-link d-flex align-items-center" style={{ cursor: 'pointer' }} title="User Profile (Coming Soon)">
+                    <i className="fa fa-user-circle fs-5"></i>
                 </div>
-
-
-                </a>
             </div>
         </div>
     </nav>
